@@ -48,35 +48,32 @@ La selección de la población se realiza mediante dos condiciones: `SEXO == 1` 
 | `EST_DIS` | Estrato de diseño | Identificador de estrato |
 
 
-##  Modelo y estimador
+## Modelo y estimador
 
 La variable dependiente es binaria:
 
-\[
-Y_i =
-\begin{cases}
-1 & \text{si el individuo declara participar en criptomonedas}\\
+$$
+Y_i = \begin{cases}
+1 & \text{si el individuo declara participar en criptomonedas} \\
 0 & \text{si declara no participar}
 \end{cases}
-\]
+$$
 
 Se estiman modelos de respuesta binaria mediante máxima verosimilitud:
 
 **Modelo Logit**
 
-\[
-P(Y_i=1\mid X_i)=
-\frac{\exp(X_i'\beta)}
-{1+\exp(X_i'\beta)}
-\]
+$$
+P(Y_i = 1 \mid X_i) = \frac{\exp(X_i'\beta)}{1 + \exp(X_i'\beta)}
+$$
 
 **Modelo Probit**
 
-\[
-P(Y_i=1\mid X_i)=\Phi(X_i'\beta)
-\]
+$$
+P(Y_i = 1 \mid X_i) = \Phi(X_i'\beta)
+$$
 
-Donde \(X_i\) contiene las preferencias intertemporales, los indicadores de inclusión financiera y las características sociodemográficas y económicas de cada individuo.
+Donde $X_i$ contiene las preferencias intertemporales, los indicadores de inclusión financiera y las características sociodemográficas y económicas de cada individuo.
 
 La elección de estos estimadores responde a la naturaleza dicotómica de la variable dependiente. A diferencia de un modelo lineal de probabilidad estimado por mínimos cuadrados ordinarios, Logit y Probit modelan directamente probabilidades acotadas entre cero y uno.
 
@@ -94,13 +91,9 @@ La comparación entre M2 y M3 se realizará tanto en sus muestras disponibles co
 
 El resultado principal de interpretación serán los efectos marginales promedio (AME):
 
-\[
-AME_j =
-\frac{1}{N}
-\sum_{i=1}^{N}
-\frac{\partial P(Y_i=1\mid X_i)}
-{\partial X_{ij}}
-\]
+$$
+AME_j = \frac{1}{N} \sum_{i=1}^{N} \frac{\partial P(Y_i = 1 \mid X_i)}{\partial X_{ij}}
+$$
 
 Los AME permiten expresar las asociaciones estimadas en términos de cambios promedio en la probabilidad predicha de participación en criptomonedas. Para variables categóricas se calcularán cambios discretos respecto de una categoría de referencia.
 
