@@ -1,0 +1,7 @@
+﻿Modelo,Enlace,Convergencia,Observaciones,Casos_positivos,Casos_negativos,UPM,Estratos,Probabilidades_extremas,Coeficientes_abs_mayor_10,Errores_estandar_abs_mayor_10
+M1,Logit,True,1894,115,1779,1181,187,0,0,0
+M1,Probit,True,1894,115,1779,1181,187,0,0,0
+M2,Logit,True,1687,103,1584,1069,185,0,0,0
+M2,Probit,True,1687,103,1584,1069,185,0,0,0
+M3,Logit,True,1687,103,1584,1069,185,0,0,0
+M3,Probit,True,1687,103,1584,1069,185,0,0,0
